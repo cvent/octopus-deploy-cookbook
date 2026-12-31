@@ -19,6 +19,7 @@
 # limitations under the License.
 #
 
+require 'base64'
 require_relative 'template_scripts'
 
 # Scripts to install the server wrapped in an ERB
